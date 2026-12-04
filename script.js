@@ -75,7 +75,7 @@ function commander(produits, id, quantite) {
     if (quantite > produit.stock) {
         return "Stock insuffisant";
     }
-    produit.stock -= quantite;
+    produit.stock = produit.stock - quantite;
     return "Commande validée : " + (produit.prix * quantite) + " DH";
 }
 
