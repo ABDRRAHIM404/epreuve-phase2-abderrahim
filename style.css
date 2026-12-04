@@ -156,7 +156,13 @@ footer {
 
 @media (max-width: 768px) {
     header {
+        flex-direction: column;
+        gap: 0.5rem;
         padding: 1rem;
+    }
+
+    header nav ul {
+        gap: 1rem;
     }
 
     main {
