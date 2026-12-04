@@ -35,7 +35,7 @@ function chercher(produits, mot) {
 function valeurDuStock(produits) {
     let total = 0;
     for (const p of produits) {
-        total += p.prix * p.stock;
+        total = total + (p.prix * p.stock);
     }
     return total;
 }
