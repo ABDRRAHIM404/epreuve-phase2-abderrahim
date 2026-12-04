@@ -186,6 +186,7 @@ footer {
 
 footer a {
     color: var(--blanc);
+    text-decoration: none;
     transition: opacity 0.3s ease;
 }
 
