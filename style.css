@@ -50,9 +50,11 @@ header nav ul {
 header nav a {
     color: var(--blanc);
     text-decoration: none;
+    transition: opacity 0.3s ease;
 }
 
 header nav a:hover {
+    opacity: 0.8;
     text-decoration: underline;
 }
 
@@ -69,11 +71,17 @@ main {
     background-color: var(--blanc);
     padding: 2rem;
     border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
 .produit img {
     width: 45%;
     border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.produit img:hover {
+    transform: scale(1.02);
 }
 
 .infos {
@@ -104,11 +112,13 @@ button {
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 button:hover {
     background-color: var(--vert);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .similaires {
@@ -130,11 +140,23 @@ button:hover {
     padding: 1rem;
     border-radius: 12px;
     text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carte:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .carte img {
     width: 100%;
     border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.carte:hover img {
+    transform: scale(1.03);
 }
 
 .carte h3 {
